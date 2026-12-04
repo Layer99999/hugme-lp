@@ -1,6 +1,16 @@
 {
   "announcements": [
     {
+      "id": "law-2026-12-single-parent-deduction-child-income",
+      "date": "2026-12-04",
+      "category": "law",
+      "headline": "2026年分から、ひとり親控除の対象になる子の所得の上限が62万円に上がりました",
+      "body": "ひとり親控除を受けるための条件のうち、生計を一にする子の総所得金額等の上限が、58万円以下から62万円以下に上がりました。2026年12月1日に施行され、2026年分（令和8年分）の所得税から適用されます。子の収入が給与だけなら、給与収入136万円以下が目安です。控除額は2026年分は35万円のままで、38万円になるのは2027年分からです。年末調整や確定申告での扱いは、勤務先や税務署でご確認ください。",
+      "source": "国税庁",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1171.htm",
+      "theme": "お金"
+    },
+    {
       "id": "law-2026-11-public-housing-single-parent-deduction",
       "date": "2026-11-11",
       "category": "law",
