@@ -1,6 +1,16 @@
 {
   "announcements": [
     {
+      "id": "law-2026-12-food-tax-cut-worker-support",
+      "date": "2026-12-16",
+      "category": "law",
+      "headline": "2027年4月から2年間、飲食料品の消費税率を1%に下げ、働く人に支援金を支給する法律が成立しました",
+      "body": "2026年12月14日に国会で成立しました。2027年4月1日から2029年3月31日まで、飲食料品の消費税率が、地方消費税と合わせて1%になります。あわせて、所得が一定の範囲にある働く人に年1回支給する「就業者負担軽減支援金」が新しくできます。支援金の額は、前年の所得と扶養する子の数（2027・2028年度は16歳未満）に応じて決まります。対象になる所得の範囲と金額は、今後、政令で定められます。",
+      "source": "内閣官房",
+      "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/index.html",
+      "theme": "お金"
+    },
+    {
       "id": "law-2026-12-joint-custody-stats-july",
       "date": "2026-12-04",
       "category": "law",
