@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://hugme.tigerlabo.com/guide/</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://hugme.tigerlabo.com/guide/renraku-toritakunai/</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://hugme.tigerlabo.com/guide/kodomo-kimochi-menkai/</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -207,6 +207,60 @@
   <url>
     <loc>https://hugme.tigerlabo.com/column/hitorioya-kojo-kaisei/</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/bekkyo-menkai-koryu/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/menkai-chotei-moushitate/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/rikon-kyogisho-kosei-shosho/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/hotei-yoiku-hi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/menkai-cancel-taichou/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/dv-soudan-saki/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/yoiku-hi-zogaku-gengaku/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/nyuyoji-menkai/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hugme.tigerlabo.com/guide/menkai-kiroku/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
